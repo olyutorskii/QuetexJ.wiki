@@ -5,5 +5,5 @@ QuetexJ Project Top Wiki page
  that supports pseudo endless text-component.
 
 * [QuetexJ GitHub repository and README.md](https://github.com/olyutorskii/QuetexJ)
-* [QuetexJ API docs](https://olyutorskii.github.io/QuetexJ/site/apidocs/)
-* [QuetexJ Project documentation (by Maven site)](https://olyutorskii.github.io/QuetexJ/site/)
+* [QuetexJ API docs](https://olyutorskii.github.io/QuetexJ/apidocs/)
+* [QuetexJ Project documentation (by Maven site)](https://olyutorskii.github.io/QuetexJ/)
